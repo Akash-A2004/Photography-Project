@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Register</title>
+  <link rel="icon" href="./image/icons8-login-48.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <main class="container" role="main" aria-labelledby="login-title">
+    <header class="brand">
+      <div class="logo">
+       <img src="./image/edit.jpeg" height="50px" width="50px" alt="">
+      </div>
+      <div>
+        <h1 id="login-title">Photography</h1>
+      </div>
+    </header>
+    <h4 class="page">Welcome to Register page</h4>
+
+    <form action="#" method="post" novalidate>
+      <div>
+        <label for="username">Name</label>
+        <input id="username" name="username" class="input" type="text" placeholder="Enter your Name" required autocomplete="username">
+      </div>
+      <div>
+        <label for="username">Email</label>
+        <input id="username" name="username" class="input" type="text" placeholder="Enter your email id" required autocomplete="username">
+      </div>
+
+      <div>
+        <label for="password">Password</label>
+        <div style="position:relative">
+          <input id="password" name="password" class="input" type="password" placeholder="Enter your password" required autocomplete="current-password">
+        </div>
+      </div>
+
+      <div class="links">
+        <label style="font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px">
+          <input type="checkbox" name="remember"> Remember me
+        </label>
+        <a href="#" id="forgot">Forgot password?</a>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="btn">Sign in</button>
+        <button type="button" class="btn secondary" onclick="login()">Go to login</button>
+      </div>
+
+    </form>
+  </main>
+</body>
+<script>
+    function login(){
+    window.location.href="./index.html"
+  }
+</script>
+</html>

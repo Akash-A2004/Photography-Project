@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>SignIn</title>
+  <title>Login</title>
   <link rel="icon" href="./image/icons8-login-48.png">
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,6 +21,8 @@
         
       </div>
     </header>
+    <h4 class="page">Welcome to Login page</h4>
+
 
     <form action="#" method="post" novalidate>
       <div>
@@ -44,14 +46,15 @@
 
       <div class="actions">
         <button type="submit" class="btn">Sign in</button>
-        <button type="button" class="btn secondary" onclick="location.href='#create'">Create new account</button>
+        <button type="button" class="btn secondary" onclick="register()">Create new account</button>
       </div>
 
-      <p class="foot">By continuing you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</p>
     </form>
   </main>
-
-
-  
 </body>
+<script>
+  function register(){
+    window.location.href="./Register.html"
+  }
+</script>
 </html>

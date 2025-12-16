@@ -1,4 +1,4 @@
-/* media.css */
+
 /* For tablets: width between 481px and 768px */
 @media only screen and (max-width: 1024px) {
   .navbar {
@@ -183,7 +183,6 @@
 }
 
 /* contact */
-
 @media (max-width: 768px) {
   .contact-section {
     flex-direction: column;
@@ -194,7 +193,6 @@
 }
 
 /* footer */
-
 @media (max-width: 768px) {
   .footer-container {
     grid-template-columns: 1fr 1fr;
@@ -207,5 +205,16 @@
   }
   .social-icons {
     margin-top: 10px;
+  }
+}
+@media (max-width: 768px) {
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;               
+  }
+  .footer-bottom a {
+    display: inline-block;
+    margin: 3px 6px;
   }
 }
